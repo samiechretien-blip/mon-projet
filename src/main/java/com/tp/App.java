@@ -9,4 +9,3 @@ public class App {
     }
 }
 // test CI
-erreur de syntaxe
